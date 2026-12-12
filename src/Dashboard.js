@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import { useState } from "react";
 
 function User(){
@@ -20,8 +19,6 @@ function User(){
                     mobileNumber: mobileNumber,
                 }),
             });
-
-            let resJson = await res.json();
             if (res.status === 200) {
                 setName("");
                 setEmail("");
